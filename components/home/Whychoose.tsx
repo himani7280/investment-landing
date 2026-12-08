@@ -3,6 +3,7 @@
 import React, { useEffect, useState, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { anchorHref } from "@/data/investmentContent";
 import {
   ArrowUpRight,
   Handshake,
@@ -161,7 +162,7 @@ const Whychoose = () => {
             {/* Get In Touch Button */}
             <motion.div variants={fadeIn}>
               <Link
-                href={content.buttonLink}
+                href={anchorHref(content.buttonLink)}
                 className="mt-6 inline-flex h-[44px] w-[210px] items-center justify-between rounded-full bg-gradient-to-r from-[#0da9f7] to-[#2565ee] pl-6 pr-2 text-[12px] font-semibold text-white shadow-[0_7px_20px_rgba(0,135,255,0.25)] transition hover:scale-[1.02] lg:h-[48px] lg:w-[225px]"
               >
                 <span>{content.buttonText}</span>

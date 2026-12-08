@@ -13,9 +13,11 @@ import {
   FaPhoneAlt,
   FaEnvelope,
   FaClock,
+  FaArrowUp,
 } from "react-icons/fa";
 import { motion, Variants } from "framer-motion";
 import { investmentContent } from "@/data/investmentContent";
+import { anchorHref, sectionIds } from "@/data/investmentContent";
 
 // Animation Variants
 const footerContainerVariants: Variants = {
@@ -70,14 +72,14 @@ const Footer = () => {
           whileInView="visible"
           viewport={{ once: true, margin: "-50px" }}
           variants={footerContainerVariants}
-          className="grid grid-cols-1 items-stretch gap-8 sm:grid-cols-2 lg:grid-cols-[1.2fr_0.9fr_1fr_1.1fr] lg:gap-8"
+          className="grid grid-cols-1 items-stretch gap-8 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1.2fr] lg:gap-8"
         >
           
           <motion.div variants={columnVariants} className="flex h-full flex-col justify-between pr-0 lg:pr-2">
             <div>
               {/* Logo */}
               <div className="mb-4 -ml-2 ">
-                <Link href={investmentContent.siteChrome.header.navigation.items[0].href} aria-label={`${investmentContent.siteChrome.brandName} Home`}>
+                <Link href={anchorHref(investmentContent.siteChrome.header.navigation.items[0].href)} aria-label={`${investmentContent.siteChrome.brandName} Home`}>
                   <Image
                     src={investmentContent.siteChrome.logo}
                     alt={investmentContent.siteChrome.brandName}
@@ -128,10 +130,10 @@ const Footer = () => {
             <div className="mb-4 h-[3px] w-8 rounded-full bg-[#0052cc]" />
 
             <ul className="space-y-2.5">
-              {content.quickLinks.map((item) => (
-                <li key={item.name}>
+              {investmentContent.siteChrome.header.navigation.items.map((item) => (
+                <li key={item.key}>
                   <Link
-                    href={item.href}
+                    href={anchorHref(item.href)}
                     className="group flex items-center gap-2 text-[14px] text-[#52637e] transition-colors duration-200 hover:text-[#0052cc]"
                   >
                     <motion.div
@@ -143,37 +145,7 @@ const Footer = () => {
                         size={10}
                         className="text-[#0052cc] transition-transform duration-200 group-hover:translate-x-0.5"
                       />
-                      <span>{item.name}</span>
-                    </motion.div>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-
-          <motion.div variants={columnVariants} className="flex h-full flex-col border-l-0 border-[#edf2f7] lg:border-l lg:pl-8">
-            <h3 className="mb-2 text-[18px] font-bold text-[#021838]">
-              {content.servicesTitle}
-            </h3>
-            <div className="mb-4 h-[3px] w-8 rounded-full bg-[#0052cc]" />
-
-            <ul className="space-y-2.5">
-              {content.services.map((item) => (
-                <li key={item.name}>
-                  <Link
-                    href={item.href}
-                    className="group flex items-center gap-2 text-[14px] text-[#52637e] transition-colors duration-200 hover:text-[#0052cc]"
-                  >
-                    <motion.div
-                      whileHover={{ x: 3 }}
-                      transition={{ type: "spring", stiffness: 400 }}
-                      className="flex items-center gap-2"
-                    >
-                      <FaChevronRight
-                        size={10}
-                        className="text-[#0052cc] transition-transform duration-200 group-hover:translate-x-0.5"
-                      />
-                      <span>{item.name}</span>
+                      <span>{item.label}</span>
                     </motion.div>
                   </Link>
                 </li>
@@ -190,7 +162,7 @@ const Footer = () => {
             <div className="space-y-3.5">
               {/* Address */}
               <div className="flex items-start gap-3">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#ebf3fe] text-[#0052cc]">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#0052cc] text-white">
                   <FaMapMarkerAlt size={15} />
                 </div>
                 <p className="pt-0.5 text-[14px] leading-snug text-[#52637e]">
@@ -202,7 +174,7 @@ const Footer = () => {
 
               {/* Phone */}
               <div className="flex items-start gap-3">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#ebf3fe] text-[#0052cc]">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#0052cc] text-white">
                   <FaPhoneAlt size={14} />
                 </div>
                 <div className="pt-0.5 text-[14px] leading-relaxed text-[#52637e]">
@@ -217,7 +189,7 @@ const Footer = () => {
 
               {/* Email */}
               <div className="flex items-center gap-3">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#ebf3fe] text-[#0052cc]">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#0052cc] text-white">
                   <FaEnvelope size={14} />
                 </div>
                 <a
@@ -242,23 +214,29 @@ const Footer = () => {
         variants={bottomBarVariants}
         className="bg-[#021838] py-3 text-white"
       >
-        <div className="mx-auto flex w-full max-w-[1440px] flex-col items-center justify-between gap-3 px-4 sm:px-6 lg:px-8 xl:px-10 text-center lg:flex-row lg:text-left">
+        <div className="mx-auto flex w-full max-w-[1440px] flex-col items-center justify-between gap-3 px-4 sm:px-6 lg:px-8 xl:px-10 text-center lg:justify-center lg:text-center">
           <p className="text-[13px] text-slate-300">
-            {content.copyright}
+            {content.copyright}{" "}
+            <a
+              href="https://lestow.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-white transition-colors hover:underline"
+            >
+              Lestow
+            </a>
           </p>
-
-          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[13px] text-slate-300">
-            {content.legalLinks.map((link, index) => (
-              <Fragment key={link.name}>
-                {index > 0 && <span className="hidden h-4 w-px bg-slate-600 sm:block" />}
-                <Link href={link.href} className="transition-colors hover:text-white">
-                  {link.name}
-                </Link>
-              </Fragment>
-            ))}
-          </div>
         </div>
       </motion.div>
+
+      <button
+        type="button"
+        aria-label="Scroll to top"
+        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+        className="fixed bottom-6 right-6 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-[#0052cc] text-white shadow-lg transition hover:bg-[#003f9e]"
+      >
+        <FaArrowUp size={16} />
+      </button>
     </footer>
   );
 };

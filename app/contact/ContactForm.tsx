@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import {
   User,
   Mail,
@@ -10,6 +10,7 @@ import {
   MessageSquare,
   ArrowRight,
   MapPin,
+  X,
   Headphones,
 } from "lucide-react";
 import { motion, Variants } from "framer-motion";
@@ -56,9 +57,12 @@ const itemVariants: Variants = {
 };
 
 const ContactForm = () => {
+  const [submitted, setSubmitted] = useState(false);
+
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    console.log("Form submitted");
+    e.currentTarget.reset();
+    setSubmitted(true);
   };
 
   return (
@@ -94,7 +98,7 @@ const ContactForm = () => {
             </motion.div>
 
             {/* Form Fields */}
-            <form onSubmit={handleSubmit} className="space-y-4">
+            <form onSubmit={handleSubmit} onChange={() => setSubmitted(false)} className="space-y-4">
               {/* Row 1: Name & Email */}
               <motion.div variants={itemVariants} className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div className="relative">
@@ -203,6 +207,23 @@ const ContactForm = () => {
                   />
                 </motion.button>
               </motion.div>
+
+              {submitted && (
+                <div
+                  role="status"
+                  className="flex items-start justify-between gap-3 rounded-md border border-green-200 bg-green-50 px-4 py-3 text-sm font-medium text-green-700"
+                >
+                  <p>{content.successMessage}</p>
+                  <button
+                    type="button"
+                    aria-label="Close message"
+                    onClick={() => setSubmitted(false)}
+                    className="shrink-0 rounded p-0.5 text-green-700 transition hover:bg-green-100"
+                  >
+                    <X size={16} />
+                  </button>
+                </div>
+              )}
             </form>
           </motion.div>
 

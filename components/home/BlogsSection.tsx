@@ -3,6 +3,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { anchorHref } from "@/data/investmentContent";
 import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { investmentContent } from "@/data/investmentContent";
@@ -89,7 +90,7 @@ const BlogsSection = () => {
               className="h-full"
             >
               <Link
-                href={blog.href || detailLink}
+                href={anchorHref(blog.href || detailLink)}
                 className="group flex h-full flex-col justify-between overflow-hidden rounded-xl border border-[#dbe5f0] bg-white shadow-[0_2px_10px_rgba(0,0,0,0.03)] transition-all duration-300 hover:border-[#bcd7f7] hover:shadow-[0_10px_25px_rgba(0,75,160,0.10)] cursor-pointer"
               >
                 <div>

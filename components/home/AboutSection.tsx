@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { anchorHref } from "@/data/investmentContent";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import {
@@ -88,7 +89,7 @@ const AboutSection = () => {
             </p>
 
             {/* Features Row */}
-            <div className="mt-8 grid grid-cols-1 gap-y-6 sm:grid-cols-3 sm:gap-y-0">
+            <div className="mt-8 grid grid-cols-1 gap-y-6 sm:grid-cols-3 sm:gap-y-0 lg:grid-cols-1 lg:gap-y-5 xl:grid-cols-3 xl:gap-y-0">
               {features.map((feature, index) => {
                 const Icon = feature.icon;
 
@@ -97,7 +98,7 @@ const AboutSection = () => {
                     key={feature.title}
                     className={`group flex cursor-pointer min-w-0 items-start gap-3 ${
                       index > 0
-                        ? "sm:border-l sm:border-[#dce4ef] sm:pl-[14px]"
+                        ? "sm:border-l sm:border-[#dce4ef] sm:pl-[14px] lg:border-l-0 lg:pl-0 xl:border-l xl:pl-[14px]"
                         : "sm:pr-[10px]"
                     } ${index === 1 ? "sm:pr-[10px]" : ""}`}
                   >
@@ -130,7 +131,7 @@ const AboutSection = () => {
             {/* Button + Divider + Closing Callout */}
             <div className="mt-9 flex flex-col gap-5 sm:flex-row sm:items-center">
               <Link
-                href={content.buttonLink || "/aboutus"}
+                href={anchorHref(content.buttonLink || "/aboutus")}
                 className="flex h-[46px] w-full max-w-[210px] items-center justify-center gap-3 rounded-[6px] bg-[#2d6fc4] px-6 text-[14px] font-semibold text-white shadow-sm transition hover:bg-[#245fa9]"
               >
                 {content.buttonText}

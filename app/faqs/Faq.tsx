@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { anchorHref } from "@/data/investmentContent";
 import { motion, AnimatePresence } from "framer-motion";
 import { investmentContent } from "@/data/investmentContent";
 
@@ -319,7 +320,7 @@ const Faq = () => {
               {/* CTA */}
               <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
                 <Link
-                  href={content.contact.buttonLink}
+                  href={anchorHref(content.contact.buttonLink)}
                   className="flex w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-5 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700 sm:px-6"
                 >
                   {content.contact.buttonText}

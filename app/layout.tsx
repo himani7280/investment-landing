@@ -19,7 +19,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className="h-full antialiased"
+      className="h-full scroll-smooth scroll-pt-[110px] antialiased"
       style={fonts.variables as CSSProperties}
     >
       <head>

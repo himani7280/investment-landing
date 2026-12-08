@@ -3,6 +3,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { anchorHref } from "@/data/investmentContent";
 import {
   ArrowRight,
   BarChart3,
@@ -57,16 +58,22 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
   return (
     <section className="home-hero relative w-full overflow-hidden bg-white">
       {/* LEFT WHITE GRADIENT ONLY (Text backing) */}
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 hidden w-full bg-gradient-to-r from-white via-white/95 to-transparent md:block md:w-[60%] lg:w-[55%]" />
+      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 hidden w-full bg-gradient-to-r from-white via-white/95 to-transparent lg:block lg:w-[55%]" />
 
       {/* Right Artwork: Businessman, Laptop, Cityscape (Shifted slightly right on 768px+) */}
-      <div className="pointer-events-none absolute inset-y-0 right-0 hidden aspect-[792/572] h-full md:block">
+      <div
+        className="pointer-events-none absolute inset-y-0 right-0 hidden aspect-[792/572] h-full lg:block"
+        style={{
+          WebkitMaskImage: "linear-gradient(to right, transparent 0%, #000 22%)",
+          maskImage: "linear-gradient(to right, transparent 0%, #000 22%)",
+        }}
+      >
         <Image
           src="/hero-right.webp"
           alt={content.imageAlt || "Plan, invest, grow, achieve with PrimeCore"}
           fill
           priority
-          sizes="(min-width: 768px) 800px, 100vw"
+          sizes="(min-width: 1024px) 800px, 100vw"
           className="object-cover object-[82%_bottom]"
         />
       </div>
@@ -120,14 +127,14 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
             className="mt-[24px] flex flex-col gap-3 min-[426px]:flex-row"
           >
             <Link
-              href={content.primaryLink || "/bookConsultation"}
+              href={anchorHref(content.primaryLink || "/bookConsultation")}
               className="flex h-[40px] w-full items-center justify-center gap-2.5 rounded-[4px] bg-[#2d6fc4] px-5 text-[13.5px] font-medium text-white transition hover:bg-[#245fa9] min-[426px]:w-[215px] shadow-[0_4px_12px_rgba(45,111,196,0.25)]"
             >
               {content.primaryButton}
               <ArrowRight size={15} strokeWidth={1.8} />
             </Link>
             <Link
-              href={content.secondaryLink || "/service"}
+              href={anchorHref(content.secondaryLink || "/service")}
               className="flex h-[40px] w-full items-center justify-center rounded-[4px] border border-[#7d8798] bg-white/60 px-5 text-[13.5px] font-medium text-[#0b1a33] transition hover:bg-white min-[426px]:w-[195px]"
             >
               {content.secondaryButton}
@@ -137,7 +144,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
 
         {/* Small Screens Artwork Display (Only below 768px) */}
         <div
-          className="relative -mx-5 mt-5 aspect-[792/572] sm:-mx-8 md:hidden"
+          className="relative -mx-5 mt-5 aspect-[792/572] sm:-mx-8 lg:hidden"
           style={{
             WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 14%)",
             maskImage: "linear-gradient(to bottom, transparent 0%, #000 14%)",

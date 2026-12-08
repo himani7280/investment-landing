@@ -1,0 +1,1041 @@
+{
+  "Investment": {
+    "fonts": {
+      "stylesheet": "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@400;500;700;900&display=swap",
+      "variables": {
+        "--font-poppins": "'Poppins', sans-serif",
+        "--font-roboto": "'Roboto', sans-serif"
+      }
+    },
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "InvestmentSiteChrome1",
+          "Footer": "InvestmentSiteChrome1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "InvestmentHomeHero1"
+              },
+              {
+                "key": "About",
+                "component": "InvestmentAbout1"
+              },
+              {
+                "key": "Services",
+                "component": "InvestmentServices1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "InvestmentWhyChooseUs1"
+              },
+              {
+                "key": "HowItWorks",
+                "component": "InvestmentHowItWorks1"
+              },
+              {
+                "key": "Partners",
+                "component": "InvestmentPartners1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "InvestmentTestimonials1"
+              },
+              {
+                "key": "Blog",
+                "component": "InvestmentBlog1"
+              },
+              {
+                "key": "Faq",
+                "component": "InvestmentFaq1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Hero": {
+        "variants": {
+          "InvestmentAboutHero1": {
+            "title": "About Us",
+            "image": "/banner.webp"
+          },
+          "InvestmentContactHero1": {
+            "title": "Contact Us",
+            "image": "/banner.webp"
+          },
+          "InvestmentBlogHero1": {
+            "title": "Blogs",
+            "image": "/banner.webp"
+          },
+          "InvestmentServicesHero1": {
+            "title": "Our Services",
+            "image": "/banner.webp"
+          },
+          "InvestmentProcessHero1": {
+            "title": "Investment Process",
+            "image": "/banner.webp"
+          },
+          "InvestmentBlogDetailHero1": {
+            "title": "Blog Detail",
+            "image": "/banner.webp"
+          },
+          "InvestmentServiceDetailHero1": {
+            "title": "Service Detail",
+            "image": "/banner.webp"
+          },
+          "InvestmentMissionVisionHero1": {
+            "title": "Mission & Vision",
+            "image": "/banner.webp"
+          },
+          "InvestmentWhyChooseUsHero1": {
+            "title": "Why Choose Us",
+            "image": "/banner.webp"
+          },
+          "InvestmentOurTeamHero1": {
+            "title": "Our Team",
+            "image": "/banner.webp"
+          },
+          "InvestmentTeamDetailsHero1": {
+            "title": "Team Detail",
+            "image": "/banner.webp"
+          },
+          "InvestmentPartnersHero1": {
+            "title": "Our Partners",
+            "image": "/banner.webp"
+          },
+          "InvestmentTestimonialsHero1": {
+            "title": "Testimonials",
+            "image": "/banner.webp"
+          },
+          "InvestmentFaqHero1": {
+            "title": "FAQ",
+            "image": "/banner.webp"
+          },
+          "InvestmentAwardsHero1": {
+            "title": "Awards & Achievements",
+            "image": "/banner.webp"
+          },
+          "InvestmentPrivacyHero1": {
+            "title": "Privacy & Policy",
+            "image": "/banner.webp"
+          },
+          "InvestmentSitemapHero1": {
+            "title": "Sitemap",
+            "image": "/banner.webp"
+          },
+          "InvestmentDisclaimerHero1": {
+            "title": "Disclaimer",
+            "image": "/banner.webp"
+          },
+          "InvestmentTermsHero1": {
+            "title": "Terms & Conditions",
+            "image": "/banner.webp"
+          },
+          "InvestmentThankYouHero1": {
+            "title": "Thank You",
+            "image": "/banner.webp"
+          },
+          "InvestmentConsultationHero1": {
+            "title": "Book Consultation",
+            "image": "/banner.webp"
+          }
+        }
+      },
+      "HomeHero": {
+        "variants": {
+          "InvestmentHomeHero1": {
+            "image": "/hero.webp",
+            "imageAlt": "PrimeCore Investment Advisor",
+            "badge": "SMART INVESTMENTS. BRIGHTER POSSIBILITIES.",
+            "titleStart": "Build Wealth",
+            "titleBeforeHighlight": "with",
+            "titleHighlight": "Clarity",
+            "titleEnd": "and Confidence.",
+            "description": "At PrimeCore, we provide expert investment advisory services designed to help you achieve your financial goals and create a more secure tomorrow.",
+            "primaryButton": "Book a Consultation",
+            "primaryLink": "/bookConsultation",
+            "secondaryButton": "Explore Our Services",
+            "secondaryLink": "/service",
+            "features": [
+              {
+                "title": "Personalized Strategies",
+                "description": "Tailored to your unique goals."
+              },
+              {
+                "title": "Trusted Expertise",
+                "description": "Guidance from experienced financial advisors."
+              },
+              {
+                "title": "Long-Term Focus",
+                "description": "Building sustainable wealth for future generations."
+              }
+            ],
+            "sidebar": {
+              "topWords": [
+                "PLAN",
+                "INVEST",
+                "GROW",
+                "ACHIEVE"
+              ],
+              "brand": "PRIMECORE",
+              "bottomLines": [
+                "A STRONGER",
+                "TOMORROW",
+                "STARTS",
+                "TODAY."
+              ]
+            }
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "InvestmentAbout1": {
+            "image": "/about.webp",
+            "imageAlt": "PrimeCore Investment Advisors",
+            "badge": "ABOUT US",
+            "titleStart": "Empowering Businesses",
+            "titleMiddle": "To Grow",
+            "titleHighlight": "Smarter",
+            "description": "At PrimeCore, we are committed to helping businesses and individuals make informed financial decisions. With deep market knowledge and a client-first approach, we provide tailored investment advisory solutions designed to create long-term value and sustainable growth.",
+            "features": [
+              {
+                "icon": "BarChart3",
+                "title": "Strategic",
+                "subtitle": "Advisory",
+                "description": "Data-driven strategies for measurable growth."
+              },
+              {
+                "icon": "ShieldCheck",
+                "title": "Trusted",
+                "subtitle": "Partnership",
+                "description": "A relationship built on integrity and trust."
+              },
+              {
+                "icon": "Users",
+                "title": "Client-Centric",
+                "subtitle": "Approach",
+                "description": "Your goals, our priority in every decision."
+              }
+            ],
+            "buttonText": "Know More",
+            "buttonLink": "/whyChooseUs",
+            "callout": "Turn Your Financial Goals\nInto Real Opportunities."
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "InvestmentServices1": {
+            "image": "/service.webp",
+            "imageAlt": "PrimeCore Financial Services",
+            "badge": "OUR SERVICES",
+            "titleStart": "Tailored Financial Solutions\nFor Your",
+            "titleHighlight": "Greater Tomorrow",
+            "description": "At PrimeCore, we deliver expert-driven financial services to help you plan, grow, and secure what matters most. Our solutions are designed around your goals, with clarity and confidence.",
+            "serviceLink": "/contact",
+            "items": [
+              {
+                "icon": "Shield",
+                "title": "Wealth",
+                "subtitle": "Management",
+                "description": "Preserve, grow, and transfer your wealth.",
+                "href": "/contact"
+              },
+              {
+                "icon": "FileText",
+                "title": "Financial",
+                "subtitle": "Planning",
+                "description": "Personalized plans for every life stage.",
+                "href": "/contact"
+              },
+              {
+                "icon": "Globe2",
+                "title": "Global",
+                "subtitle": "Opportunities",
+                "description": "Access international markets with confidence.",
+                "href": "/contact"
+              },
+              {
+                "icon": "Users",
+                "title": "Retirement",
+                "subtitle": "Planning",
+                "description": "Build a secure and independent future.",
+                "href": "/contact"
+              },
+              {
+                "icon": "PieChart",
+                "title": "Risk",
+                "subtitle": "Management",
+                "description": "Identify, assess, and minimize financial risks.",
+                "href": "/contact"
+              },
+              {
+                "icon": "Sprout",
+                "title": "Tax",
+                "subtitle": "Consulting",
+                "description": "Smarter tax solutions for higher savings.",
+                "href": "/contact"
+              },
+              {
+                "icon": "Handshake",
+                "title": "Business",
+                "subtitle": "Advisory",
+                "description": "Strategic support to accelerate growth.",
+                "href": "/contact"
+              },
+              {
+                "icon": "BarChart3",
+                "title": "Investment",
+                "subtitle": "Advisory",
+                "description": "Expert guidance for confident decisions.",
+                "href": "/contact"
+              }
+            ],
+            "servicePage": {
+              "badge": "OUR SERVICES",
+              "titleStart": "Financial Solutions for",
+              "titleHighlight": "Every Goal",
+              "description": "From wealth creation to risk management, our services are designed to meet your unique financial needs at every stage of life.",
+              "readMoreText": "Read More",
+              "items": [
+                {
+                  "icon": "BarChart3",
+                  "title": "Wealth Management",
+                  "description": "Personalized strategies to grow and preserve your wealth for the long term.",
+                  "image": "/service1.webp",
+                  "href": "/contact"
+                },
+                {
+                  "icon": "Shield",
+                  "title": "Retirement Planning",
+                  "description": "Plan today for a financially independent and comfortable tomorrow.",
+                  "image": "/service2.webp",
+                  "href": "/contact"
+                },
+                {
+                  "icon": "Users",
+                  "title": "Financial Planning",
+                  "description": "Holistic financial plans tailored to your goals, lifestyle, and future aspirations.",
+                  "image": "/service3.webp",
+                  "href": "/contact"
+                },
+                {
+                  "icon": "TrendingUp",
+                  "title": "Investment Advisory",
+                  "description": "Expert guidance to help you make informed and confident investment decisions.",
+                  "image": "/service.webp",
+                  "href": "/contact"
+                },
+                {
+                  "icon": "Scale",
+                  "title": "Risk Management",
+                  "description": "Protect what matters most with customized risk management solutions.",
+                  "image": "/service4.webp",
+                  "href": "/contact"
+                },
+                {
+                  "icon": "FileText",
+                  "title": "Tax Planning",
+                  "description": "Strategic tax planning to maximize savings and enhance returns.",
+                  "image": "/service5.webp",
+                  "href": "/contact"
+                },
+                {
+                  "icon": "UsersRound",
+                  "title": "Estate Planning",
+                  "description": "Ensure a smooth transfer of your wealth for future generations.",
+                  "image": "/service6.webp",
+                  "href": "/contact"
+                },
+                {
+                  "icon": "BriefcaseBusiness",
+                  "title": "Business Financial Advisory",
+                  "description": "Tailored financial strategies to help your business grow and stay resilient.",
+                  "image": "/service1.webp",
+                  "href": "/contact"
+                }
+              ]
+            },
+            "getInTouch": {
+              "image": "/contact.webp",
+              "badge": "LET'S PLAN A BRIGHTER TOMORROW",
+              "title": "Ready to Take the Next Step?",
+              "description": "Connect with our experts today and get personalized financial guidance based on your goals.",
+              "buttonText": "Get in Touch",
+              "href": "/contact"
+            }
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "InvestmentWhyChooseUs1": {
+            "badge": "WHY CHOOSE US",
+            "titleLines": [
+              "Why You Should",
+              "Choose Our",
+              "Company?"
+            ],
+            "description": "We are committed to delivering exceptional solutions that help your business grow. Our customer-focused approach, industry expertise, and innovative strategies set us apart from the rest.",
+            "trustedTitle": "Trusted by 500+ Happy Clients",
+            "trustedDescription": "Your success is our priority, and we're with you every step of the way.",
+            "buttonText": "Get In Touch",
+            "buttonLink": "/contact",
+            "decorativeImages": [
+              {
+                "image": "/team1.webp",
+                "alt": "Financial consultation"
+              },
+              {
+                "image": "/hero.webp",
+                "alt": "Business meeting"
+              }
+            ],
+            "services": [
+              {
+                "image": "/team1.webp",
+                "imageAlt": "Financial consultation",
+                "title": "Personalized Strategies",
+                "description": "Tailored financial guidance for your unique goals."
+              },
+              {
+                "image": "/hero.webp",
+                "imageAlt": "Business meeting",
+                "title": "Insurance\nManagements",
+                "description": "Secure your future with\nreliable coverage\nsolutions."
+              },
+              {
+                "title": "Strategic\nInvestments",
+                "description": "Build wealth with\nsmart and sustainable\nstrategies."
+              }
+            ]
+          }
+        }
+      },
+      "HowItWorks": {
+        "variants": {
+          "InvestmentHowItWorks1": {
+            "badge": "HOW IT WORKS",
+            "titleStart": "Connect, Collaborate, & Create",
+            "titleHighlight": "Limitless Opportunities.",
+            "description": "Our simple and streamlined process helps you turn your goals into real results Ã¢â‚¬â€ with the right strategy, the right people, and the right support.",
+            "steps": [
+              {
+                "number": "01",
+                "image": "/goal1.webp",
+                "title": "Understand Your Goals",
+                "description": "We start by learning about your business, objectives, and challenges to understand what truly matters to you."
+              },
+              {
+                "number": "02",
+                "image": "/goal2.webp",
+                "title": "Plan & Strategize",
+                "description": "Our experts analyze insights and develop a customized strategy tailored to your goals."
+              },
+              {
+                "number": "03",
+                "image": "/goal3.webp",
+                "title": "Collaborate & Execute",
+                "description": "We work closely with your team to implement the plan, ensuring seamless execution at every step."
+              },
+              {
+                "number": "04",
+                "image": "/team1.webp",
+                "title": "Achieve Greater Results",
+                "description": "We track progress, optimize performance, and help you unlock new opportunities for long-term growth."
+              }
+            ]
+          }
+        }
+      },
+      "Partners": {
+        "variants": {
+          "InvestmentPartners1": {
+            "badge": "OUR PARTNERS",
+            "titleStart": "Stronger Together\nWith Our",
+            "titleHighlight": "Trusted Partners",
+            "description": "We collaborate with leading organizations to deliver greater value, innovation, and opportunities for our clients.",
+            "items": [
+              {
+                "id": 1,
+                "name": "Allianz",
+                "image": "/partners/allianz.webp"
+              },
+              {
+                "id": 2,
+                "name": "AXA",
+                "image": "/partners/axa.webp"
+              },
+              {
+                "id": 3,
+                "name": "HDFC Life",
+                "image": "/partners/hdfc-life.webp"
+              },
+              {
+                "id": 4,
+                "name": "ICICI Lombard",
+                "image": "/partners/icici-lombard.webp"
+              },
+              {
+                "id": 5,
+                "name": "Bajaj Allianz",
+                "image": "/partners/bajaj-allianz.webp"
+              },
+              {
+                "id": 6,
+                "name": "TATA AIA",
+                "image": "/partners/tata-aia.webp"
+              },
+              {
+                "id": 7,
+                "name": "SBI Life",
+                "image": "/partners/sbi-life.webp"
+              },
+              {
+                "id": 8,
+                "name": "Max Life",
+                "image": "/partners/max-life.webp"
+              },
+              {
+                "id": 9,
+                "name": "Reliance General Insurance",
+                "image": "/partners/reliance-general-insurance.webp"
+              },
+              {
+                "id": 10,
+                "name": "Kotak General Insurance",
+                "image": "/partners/kotak-general-insurance.webp"
+              },
+              {
+                "id": 11,
+                "name": "Bharti AXA",
+                "image": "/partners/bharti-axa.webp"
+              },
+              {
+                "id": 12,
+                "name": "LIC",
+                "image": "/partners/lic.webp"
+              },
+              {
+                "id": 13,
+                "name": "Digit",
+                "image": "/partners/digit.webp"
+              },
+              {
+                "id": 14,
+                "name": "Kotak Life Insurance",
+                "image": "/partners/kotak-life-insurance.webp"
+              },
+              {
+                "id": 15,
+                "name": "Policybazaar",
+                "image": "/partners/policybazaar.webp"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "InvestmentTestimonials1": {
+            "badge": "TESTIMONIALS",
+            "titleStart": "What Our",
+            "titleHighlight": "Clients Say",
+            "mainImage": "/testimonials.webp",
+            "previousLabel": "Previous testimonial",
+            "nextLabel": "Next testimonial",
+            "sideLabels": [
+              "REAL STORIES",
+              "REAL IMPACT"
+            ],
+            "items": [
+              {
+                "id": 1,
+                "name": "Rahul Mehta",
+                "role": "BUSINESS OWNER",
+                "image": "/profile1.webp",
+                "rating": 4,
+                "quote": "The team provided exceptional support and guidance throughout the entire process. Their expertise and professionalism made everything simple and hassle-free. Highly recommended!"
+              },
+              {
+                "id": 2,
+                "name": "Priya Sharma",
+                "role": "ENTREPRENEUR",
+                "image": "/profile2.webp",
+                "rating": 5,
+                "quote": "Their personalized approach and attention to detail made a real difference. The entire experience was smooth, transparent, and focused on achieving our goals."
+              },
+              {
+                "id": 3,
+                "name": "Ananya Kapoor",
+                "role": "COMPANY DIRECTOR",
+                "image": "/profile3.webp",
+                "rating": 5,
+                "quote": "I truly appreciated the team's professionalism and commitment. They understood our requirements and provided practical solutions at every step."
+              },
+              {
+                "id": 4,
+                "name": "Arjun Malhotra",
+                "role": "INVESTOR",
+                "image": "/profile4.webp",
+                "rating": 4,
+                "quote": "The guidance we received was clear, reliable, and easy to understand. Their team made the entire process comfortable and straightforward."
+              },
+              {
+                "id": 5,
+                "name": "Neha Verma",
+                "role": "BUSINESS CONSULTANT",
+                "image": "/profile.webp",
+                "rating": 5,
+                "quote": "Excellent communication and strong expertise. They stayed involved throughout the process and delivered exactly what we needed."
+              }
+            ]
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "InvestmentBlog1": {
+            "badge": "OUR LATEST BLOGS",
+            "titleStart": "Insights That Drive",
+            "titleHighlight": "Your Financial Growth",
+            "description": "Explore our latest articles, market trends, and expert advice to help you make smarter investment decisions.",
+            "readMoreText": "Read More",
+            "items": [
+              {
+                "id": 1,
+                "date": "15",
+                "month": "AUG",
+                "year": "2026",
+                "category": "INVESTMENT STRATEGY",
+                "title": "5 Smart Investment Strategies for Long-Term Wealth",
+                "description": "Discover practical investment strategies that can help you build a stronger financial future and achieve your goals with confidence.",
+                "image": "/blog1.webp",
+                "href": "/contact"
+              },
+              {
+                "id": 2,
+                "date": "10",
+                "month": "AUG",
+                "year": "2026",
+                "category": "FINANCIAL PLANNING",
+                "title": "How to Plan Your Finances in a Changing Economy",
+                "description": "Learn how to adapt your financial plan to economic changes and stay on track toward your life goals.",
+                "image": "/blog2.webp",
+                "href": "/contact"
+              },
+              {
+                "id": 3,
+                "date": "05",
+                "month": "AUG",
+                "year": "2026",
+                "category": "WEALTH MANAGEMENT",
+                "title": "Key Benefits of Working with a Financial Advisor",
+                "description": "Explore how a professional advisor can help you make informed decisions and create a more secure tomorrow.",
+                "image": "/blog3.webp",
+                "href": "/contact"
+              }
+            ]
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "InvestmentFaq1": {
+            "badge": "FAQs",
+            "titleStart": "Your Questions,",
+            "titleHighlight": "Our Answers",
+            "description": "We've answered some of the most common questions to help you better understand our services and how we can support your financial goals.",
+            "faqs": [
+              {
+                "id": 1,
+                "number": "01",
+                "question": "What services does PrimeCore offer?",
+                "answer": "We offer a comprehensive range of investment advisory services including wealth management, retirement planning, financial planning, tax planning, estate planning, and risk management. Our solutions are tailored to meet the unique goals and needs of each client."
+              },
+              {
+                "id": 2,
+                "number": "02",
+                "question": "How do I get started with PrimeCore?",
+                "answer": "Getting started is easy. Simply reach out to us through our contact form or give us a call. We will schedule an initial consultation to understand your financial goals and recommend a tailored strategy."
+              },
+              {
+                "id": 3,
+                "number": "03",
+                "question": "Are your investment strategies suitable for long-term goals?",
+                "answer": "Absolutely. Our investment strategies are designed with a long-term perspective in mind, focusing on sustainable growth and wealth preservation aligned with your future objectives."
+              },
+              {
+                "id": 4,
+                "number": "04",
+                "question": "What makes PrimeCore different from other advisory firms?",
+                "answer": "We pride ourselves on transparency, personalized service, and a client-first approach. Unlike many firms, we take the time to deeply understand your unique situation before recommending any financial products."
+              },
+              {
+                "id": 5,
+                "number": "05",
+                "question": "Do you offer personalized financial plans?",
+                "answer": "Yes, every financial plan we create is 100% personalized. We analyze your income, expenses, risk tolerance, and future goals to build a strategy that works specifically for you."
+              },
+              {
+                "id": 6,
+                "number": "06",
+                "question": "How do you manage risk in investments?",
+                "answer": "We use a diversified approach to risk management, spreading investments across various asset classes based on your risk profile. We also conduct regular portfolio reviews to ensure alignment with market conditions and your goals."
+              },
+              {
+                "id": 7,
+                "number": "07",
+                "question": "Can you help with retirement planning?",
+                "answer": "Yes, retirement planning is one of our core services. We help you estimate future expenses, optimize your savings, and choose the right retirement accounts to ensure a comfortable post-retirement life."
+              },
+              {
+                "id": 8,
+                "number": "08",
+                "question": "What is the minimum investment amount?",
+                "answer": "Our minimum investment requirements vary depending on the specific services and strategies. Please contact us directly to discuss your situation and find a plan that fits your budget."
+              },
+              {
+                "id": 9,
+                "number": "09",
+                "question": "How often will I receive updates on my investments?",
+                "answer": "You will receive regular quarterly reports, as well as annual comprehensive reviews. Additionally, we provide timely updates whenever there are significant market shifts or changes to your portfolio."
+              },
+              {
+                "id": 10,
+                "number": "10",
+                "question": "Do you provide support for tax planning?",
+                "answer": "Yes, we offer integrated tax planning services to help minimize your tax liability and maximize your returns, ensuring your investment strategy is tax-efficient."
+              }
+            ],
+            "contact": {
+              "titleStart": "Still Have",
+              "titleHighlight": "Questions?",
+              "description": "Our team is here to help you. Get in touch and we'll be happy to assist you.",
+              "phoneLabel": "Call Us",
+              "phone": "+1 00000 00000",
+              "emailLabel": "Email Us",
+              "email": "info@xyz.com",
+              "chatLabel": "Live Chat",
+              "chatDescription": "Chat with our support team",
+              "buttonText": "Get in Touch",
+              "buttonLink": "/contact"
+            },
+            "promo": {
+              "image": "/faq.webp",
+              "imageAlt": "Financial Advisor",
+              "title": "Let's Build a Brighter Financial Future",
+              "description": "Expert guidance for every step of your journey."
+            }
+          }
+        }
+      },
+      "PrivacyPolicy": {
+        "variants": {
+          "InvestmentPrivacyPolicy1": {
+            "badge": "Our Privacy Policy",
+            "titleStart": "Your Trust",
+            "titleHighlight": "Matters",
+            "description": "At PrimeCore, we are committed to protecting your personal information and maintaining your trust. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.",
+            "policies": [
+              {
+                "id": "01",
+                "title": "Information We Collect",
+                "content": "We may collect personal information such as your name, email address, phone number, and other details when you fill out a form, subscribe to our newsletter, or contact us. We may also collect non-personal information such as browser type, device information, and website usage data."
+              },
+              {
+                "id": "02",
+                "title": "How We Use Your Information",
+                "content": "We use your information to provide and improve our services, respond to your inquiries, send important updates, and offer personalized investment insights. We do not use your information for any unauthorized purpose."
+              },
+              {
+                "id": "03",
+                "title": "Information Sharing",
+                "content": "We do not sell, trade, or rent your personal information. We may share your information with trusted service providers who help us operate our website and deliver our services, under strict confidentiality agreements and only for legitimate business purposes."
+              },
+              {
+                "id": "04",
+                "title": "Data Security",
+                "content": "We implement industry-standard security measures to protect your personal information from unauthorized access, disclosure, alteration, or destruction. While we strive to protect your data, no method of transmission over the internet is 100% secure."
+              },
+              {
+                "id": "05",
+                "title": "Cookies & Tracking Technologies",
+                "content": "We use cookies and similar technologies to enhance your browsing experience, analyze website traffic, and understand user behavior. You can manage your cookie preferences through your browser settings."
+              },
+              {
+                "id": "06",
+                "title": "Your Rights",
+                "content": "You have the right to access, update, or request deletion of your personal information. If you would like to exercise any of these rights, please contact us using the details provided below."
+              },
+              {
+                "id": "07",
+                "title": "Third-Party Links",
+                "content": "Our website may contain links to third-party websites. We are not responsible for the privacy practices or content of those websites. We encourage you to review their privacy policies before providing any personal information."
+              },
+              {
+                "id": "08",
+                "title": "Policy Updates",
+                "content": "We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. The updated policy will be posted on this page with a revised effective date."
+              }
+            ],
+            "contactTitle": "Contact Us",
+            "contactDescription": "If you have any questions or concerns about this Privacy Policy or how we handle your information, please feel free to contact us.",
+            "email": "info@xyz.com",
+            "phone": "+1 00000 00000",
+            "address": "123 Market Street, New York, NY 10001, USA"
+          }
+        }
+      },
+      "SiteChromeContent": {
+        "variants": {
+          "InvestmentSiteChrome1": {
+            "logo": "/logo.webp",
+            "brandName": "PrimeCore Investment Advisors",
+            "metadata": {
+              "title": "PrimeCore Investment Advisors",
+              "description": "Personalized investment and financial advisory solutions for a secure and prosperous future."
+            },
+            "heroDataMissingText": "Hero data not found",
+            "loaderText": "LOADING",
+            "notFound": {
+              "titleStart": "Page Not",
+              "titleHighlight": "Found",
+              "descriptionLines": [
+                "The page you're looking for doesn't exist or may have been moved.",
+                "Let's get you back on track."
+              ],
+              "homeButtonText": "Back to Home",
+              "homeHref": "/",
+              "servicesPrompt": "Or explore our services",
+              "servicesHref": "/services"
+            },
+            "header": {
+              "tagline": "Invest Today. A Stronger Tomorrow.",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "socials": [
+                {
+                  "platform": "LinkedIn",
+                  "href": "https://www.linkedin.com"
+                },
+                {
+                  "platform": "Facebook",
+                  "href": "https://www.facebook.com"
+                },
+                {
+                  "platform": "Instagram",
+                  "href": "https://www.instagram.com"
+                },
+                {
+                  "platform": "YouTube",
+                  "href": "https://www.youtube.com"
+                }
+              ],
+              "navigation": {
+                "items": [
+                  {
+                    "key": "home",
+                    "label": "Home",
+                    "href": "/",
+                    "activePaths": [
+                      "/"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "key": "about",
+                    "label": "About Us",
+                    "href": "/aboutus",
+                    "activePaths": [
+                      "/aboutus"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "key": "services",
+                    "label": "Our Services",
+                    "href": "/service",
+                    "activePaths": [
+                      "/service"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "key": "whyChooseUs",
+                    "label": "Why Choose Us",
+                    "href": "/whyChooseUs",
+                    "activePaths": [
+                      "/whyChooseUs"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "key": "investmentProcess",
+                    "label": "How It Works",
+                    "href": "/investment",
+                    "activePaths": [
+                      "/investment"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "key": "contact",
+                    "label": "Our Partners",
+                    "href": "/ourPartners",
+                    "activePaths": [
+                      "/ourPartners"
+                    ],
+                    "children": []
+                  },
+                  {
+                    "key": "blog",
+                    "label": "Blog",
+                    "href": "/blog",
+                    "activePaths": [
+                      "/blog"
+                    ],
+                    "children": []
+                  }
+                ],
+                "consultationButton": {
+                  "label": "Book a Consultation",
+                  "href": "/bookConsultation"
+                },
+                "openMenuLabel": "Open menu",
+                "closeMenuLabel": "Close menu"
+              }
+            },
+            "footer": {
+              "descriptionLines": [
+                "Empowering individuals and businesses",
+                "with strategic investment solutions for a",
+                "secure and prosperous tomorrow."
+              ],
+              "quickLinksTitle": "Quick Links",
+              "contactTitle": "Contact Us",
+              "addressLines": [
+                "123 Market Street,",
+                "New York, NY 10001, USA"
+              ],
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "email": "xyz@gmail.com",
+              "emailHref": "mailto:xyz@gmail.com",
+              "hours": "Mon - Sat: 9:00 AM - 6:00 PM",
+              "socials": [
+                {
+                  "platform": "LinkedIn",
+                  "href": "https://www.linkedin.com"
+                },
+                {
+                  "platform": "Facebook",
+                  "href": "https://www.facebook.com"
+                },
+                {
+                  "platform": "Instagram",
+                  "href": "https://www.instagram.com"
+                },
+                {
+                  "platform": "YouTube",
+                  "href": "https://www.youtube.com"
+                }
+              ],
+              "copyright": "Copyright © 2026 PrimeCore. All Rights Reserved. Powered by"
+            }
+          }
+        }
+      },
+      "ContactFormContent": {
+        "variants": {
+          "InvestmentContactForm1": {
+            "formBadge": "SEND US A MESSAGE",
+            "formTitleStart": "Let's Start a",
+            "formTitleHighlight": "Conversation",
+            "formDescription": "Fill out the form below and our team will get back to you shortly.",
+            "namePlaceholder": "Full Name *",
+            "emailPlaceholder": "Email Address *",
+            "phonePlaceholder": "Phone Number *",
+            "interestPlaceholder": "Select Your Interest",
+            "interestOptions": [
+              {
+                "value": "general",
+                "label": "General Inquiry"
+              },
+              {
+                "value": "business",
+                "label": "Business Consultation"
+              },
+              {
+                "value": "support",
+                "label": "Support"
+              },
+              {
+                "value": "other",
+                "label": "Other"
+              }
+            ],
+            "messagePlaceholder": "Tell us how we can help you...",
+            "submitText": "Send Message",
+            "successMessage": "Thank you! Your message has been sent. Our team will get back to you shortly.",
+            "contactBadge": "CONTACT INFORMATION",
+            "contactTitleStart": "Reach Out to",
+            "contactTitleHighlight": "Us",
+            "contactDescription": "Feel free to contact us through any of the following channels. We're always happy to assist you.",
+            "callTitle": "Call Us",
+            "phone": "+1 00000 00000",
+            "phoneHref": "tel:+1 00000 00000",
+            "callHours": "Mon - Sat, 9:00 AM - 6:00 PM",
+            "emailTitle": "Email Us",
+            "email": "info@xyz.com",
+            "emailHref": "mailto:info@xyz.com",
+            "emailResponse": "We typically respond within 24 hours.",
+            "officeTitle": "Visit Our Office",
+            "addressLines": [
+              "123 Market Street,",
+              "New York, NY 10001, USA"
+            ],
+            "officeHours": "Mon - Sat, 9:00 AM - 6:00 PM",
+            "supportTitle": "Live Support",
+            "supportDescription": "Chat with our team for quick assistance.",
+            "supportButtonText": "Start a Live Chat"
+          }
+        }
+      },
+      "ContactLocation": {
+        "variants": {
+          "InvestmentLocation1": {
+            "badge": "OUR LOCATION",
+            "titleStart": "Find Us",
+            "titleHighlight": "Here",
+            "description": "Visit our office for a face-to-face consultation. We'd love to meet you and help you plan a brighter financial future.",
+            "mapUrl": "https://www.google.com/maps?q=123+Market+Street,+New+York,+NY+10001,+USA&output=embed",
+            "mapTitle": "PrimeCore Investment Advisors Location",
+            "image": "/contact/office.webp",
+            "imageAlt": "PrimeCore Investment Advisors office",
+            "cardTitle": "Your Financial\nFuture Starts\nHere.",
+            "cardDescription": "Plan. Invest. Grow.\nWith Confidence."
+          }
+        }
+      },
+      "ThankYouContent": {
+        "variants": {
+          "InvestmentThankYou1": {
+            "title": "Thank You!",
+            "description": "Your submission has been received. Our team will review it and get back to you shortly.",
+            "buttonText": "Back to Home",
+            "buttonHref": "/"
+          }
+        }
+      }
+    }
+  }
+}

@@ -3,6 +3,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { anchorHref } from "@/data/investmentContent";
 import {
   ArrowRight,
   BarChart3,
@@ -145,7 +146,7 @@ const ServiceSection = () => {
             {/* SERVICES GRID WITH STAGGERED ITEMS */}
             <motion.div
               variants={staggerContainer}
-              className="mt-6 grid grid-cols-2 gap-0.5 sm:grid-cols-2 md:grid-cols-3 md:gap-4 lg:grid-cols-4 lg:gap-3 xl:gap-3.5"
+              className="mt-6 grid grid-cols-2 gap-0.5 sm:grid-cols-2 md:gap-4 lg:grid-cols-2 lg:gap-3 xl:grid-cols-4 xl:gap-3.5"
             >
               {services.map((item) => {
                 const Icon = item.icon;
@@ -157,7 +158,7 @@ const ServiceSection = () => {
                     whileHover={{ y: -4, transition: { duration: 0.2 } }}
                   >
                     <Link
-                      href={item.href || content.serviceLink}
+                      href={anchorHref(item.href || content.serviceLink)}
                       className="group relative flex h-full min-h-[130px] flex-col justify-between rounded-[8px] border border-[#dfe7f1] bg-white p-3.5 shadow-[0_2px_8px_rgba(25,65,120,0.03)] transition-all duration-300 hover:border-[#bdd3f0] hover:bg-[#edf5ff] hover:shadow-[0_8px_20px_rgba(30,90,160,0.08)] sm:p-4"
                     >
                       {/* Icon + Title */}
