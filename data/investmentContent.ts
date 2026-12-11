@@ -10,10 +10,8 @@ export const investmentContent = {
   heroes: {
     about: hero.InvestmentAboutHero1,
     contact: hero.InvestmentContactHero1,
-    blog: hero.InvestmentBlogHero1,
     service: hero.InvestmentServicesHero1,
     investment: hero.InvestmentProcessHero1,
-    BlogDetail: { ...hero.InvestmentBlogDetailHero1, parent: { label: "Blog", href: "/blog" } },
     serviceDetail: { ...hero.InvestmentServiceDetailHero1, parent: { label: "Service", href: "/service" } },
     missionVision: hero.InvestmentMissionVisionHero1,
     whyChooseUs: hero.InvestmentWhyChooseUsHero1,
@@ -37,7 +35,6 @@ export const investmentContent = {
   howItWorks: sections.HowItWorks.variants.InvestmentHowItWorks1,
   partners: sections.Partners.variants.InvestmentPartners1,
   testimonials: sections.Testimonials.variants.InvestmentTestimonials1,
-  blog: sections.Blog.variants.InvestmentBlog1,
   faq: sections.Faq.variants.InvestmentFaq1,
   privacyPolicy: sections.PrivacyPolicy.variants.InvestmentPrivacyPolicy1,
   siteChrome: sections.SiteChromeContent.variants.InvestmentSiteChrome1,
@@ -57,8 +54,6 @@ const routeToAnchor: Record<string, string> = {
   "/ourPartners": "#our-partners",
   "/investment": "#how-it-works",
   "/service": "#our-services",
-  "/blog": "#blog",
-  "/blog/BlogDetail": "#blog",
   "/contact": "#contact-us",
   "/consultation": "#contact-us",
   "/bookConsultation": "#contact-us",
@@ -69,9 +64,7 @@ const routeToAnchor: Record<string, string> = {
 export const toAnchor = (href: string | undefined): string => {
   if (!href) return "#home";
   if (routeToAnchor[href]) return routeToAnchor[href];
-  if (href.startsWith("/service/") || href.startsWith("/blog/")) {
-    return href.startsWith("/service/") ? "#our-services" : "#blog";
-  }
+  if (href.startsWith("/service/")) return "#our-services";
   return href;
 };
 

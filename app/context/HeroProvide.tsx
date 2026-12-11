@@ -17,10 +17,8 @@ export interface HeroData {
 export type HeroPage =
   | "about"
   | "contact"
-  | "blog"
   | "service"
   | "investment"
-  | "BlogDetail"
   | "serviceDetail"
   | "missionVision"
   | "whyChooseUs"
@@ -40,10 +38,8 @@ export type HeroPage =
 export interface HeroContextType {
   about: HeroData;
   contact: HeroData;
-  blog: HeroData;
   service: HeroData;
   investment: HeroData;
-  BlogDetail: HeroData;
   serviceDetail: HeroData;
   missionVision: HeroData;
   whyChooseUs: HeroData;

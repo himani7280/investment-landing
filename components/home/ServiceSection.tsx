@@ -1,7 +1,7 @@
 "use client";
 
 
-import Image from "next/image";
+import ServiceCollage from "./service-collage/ServiceCollage";
 import Link from "next/link";
 import { anchorHref } from "@/data/investmentContent";
 import {
@@ -93,21 +93,11 @@ const ServiceSection = () => {
             }}
             className="relative mx-auto w-full max-w-[443px] overflow-hidden rounded-tl-2xl rounded-bl-2xl lg:max-w-none"
           >
-            <Image
-              src={content.image}
-              alt={content.imageAlt}
-              priority
-              width={443}
-              height={520}
-              sizes="(max-width: 1024px) 90vw, 443px"
-              className="
-                h-auto
-                w-full
-                object-contain
-                transition-transform
-                duration-700
-                hover:scale-[1.02]
-              "
+            <ServiceCollage
+              image={content.image}
+              imageAlt={content.imageAlt}
+              tagline={content.collage.tagline}
+              goals={content.collage.goals}
             />
           </motion.div>
 

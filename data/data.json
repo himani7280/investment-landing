@@ -64,20 +64,12 @@
             "title": "Contact Us",
             "image": "/banner.webp"
           },
-          "InvestmentBlogHero1": {
-            "title": "Blogs",
-            "image": "/banner.webp"
-          },
           "InvestmentServicesHero1": {
             "title": "Our Services",
             "image": "/banner.webp"
           },
           "InvestmentProcessHero1": {
             "title": "Investment Process",
-            "image": "/banner.webp"
-          },
-          "InvestmentBlogDetailHero1": {
-            "title": "Blog Detail",
             "image": "/banner.webp"
           },
           "InvestmentServiceDetailHero1": {
@@ -145,7 +137,7 @@
       "HomeHero": {
         "variants": {
           "InvestmentHomeHero1": {
-            "image": "/hero.webp",
+            "image": "/hero-hd.webp",
             "imageAlt": "PrimeCore Investment Advisor",
             "badge": "SMART INVESTMENTS. BRIGHTER POSSIBILITIES.",
             "titleStart": "Build Wealth",
@@ -194,6 +186,11 @@
           "InvestmentAbout1": {
             "image": "/about.webp",
             "imageAlt": "PrimeCore Investment Advisors",
+            "collage": {
+              "tagline": "Building\nStronger\nFutures",
+              "experienceValue": "30+",
+              "experienceLabel": "Years of\nExperience"
+            },
             "badge": "ABOUT US",
             "titleStart": "Empowering Businesses",
             "titleMiddle": "To Grow",
@@ -230,6 +227,10 @@
           "InvestmentServices1": {
             "image": "/service.webp",
             "imageAlt": "PrimeCore Financial Services",
+            "collage": {
+              "tagline": "Strategic\nGuidance\nfor a Brighter\nFuture",
+              "goals": "Your Goals\nOur Expertise"
+            },
             "badge": "OUR SERVICES",
             "titleStart": "Tailored Financial Solutions\nFor Your",
             "titleHighlight": "Greater Tomorrow",
@@ -590,52 +591,6 @@
                 "image": "/profile.webp",
                 "rating": 5,
                 "quote": "Excellent communication and strong expertise. They stayed involved throughout the process and delivered exactly what we needed."
-              }
-            ]
-          }
-        }
-      },
-      "Blog": {
-        "variants": {
-          "InvestmentBlog1": {
-            "badge": "OUR LATEST BLOGS",
-            "titleStart": "Insights That Drive",
-            "titleHighlight": "Your Financial Growth",
-            "description": "Explore our latest articles, market trends, and expert advice to help you make smarter investment decisions.",
-            "readMoreText": "Read More",
-            "items": [
-              {
-                "id": 1,
-                "date": "15",
-                "month": "AUG",
-                "year": "2026",
-                "category": "INVESTMENT STRATEGY",
-                "title": "5 Smart Investment Strategies for Long-Term Wealth",
-                "description": "Discover practical investment strategies that can help you build a stronger financial future and achieve your goals with confidence.",
-                "image": "/blog1.webp",
-                "href": "/contact"
-              },
-              {
-                "id": 2,
-                "date": "10",
-                "month": "AUG",
-                "year": "2026",
-                "category": "FINANCIAL PLANNING",
-                "title": "How to Plan Your Finances in a Changing Economy",
-                "description": "Learn how to adapt your financial plan to economic changes and stay on track toward your life goals.",
-                "image": "/blog2.webp",
-                "href": "/contact"
-              },
-              {
-                "id": 3,
-                "date": "05",
-                "month": "AUG",
-                "year": "2026",
-                "category": "WEALTH MANAGEMENT",
-                "title": "Key Benefits of Working with a Financial Advisor",
-                "description": "Explore how a professional advisor can help you make informed decisions and create a more secure tomorrow.",
-                "image": "/blog3.webp",
-                "href": "/contact"
               }
             ]
           }

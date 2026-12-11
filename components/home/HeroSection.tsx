@@ -62,19 +62,19 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
 
       {/* Right Artwork: Businessman, Laptop, Cityscape (Shifted slightly right on 768px+) */}
       <div
-        className="pointer-events-none absolute inset-y-0 right-0 hidden aspect-[792/572] h-full lg:block"
+        className="pointer-events-none absolute inset-y-0 right-0 hidden aspect-[1000/495] h-full overflow-hidden lg:block"
         style={{
           WebkitMaskImage: "linear-gradient(to right, transparent 0%, #000 22%)",
           maskImage: "linear-gradient(to right, transparent 0%, #000 22%)",
         }}
       >
         <Image
-          src="/hero-right.webp"
+          src={content.image}
           alt={content.imageAlt || "Investment advisor at work"}
           fill
           priority
           sizes="(min-width: 1024px) 800px, 100vw"
-          className="object-cover object-[82%_bottom]"
+          className="origin-bottom-right scale-[1.18] object-cover object-right"
         />
       </div>
 
@@ -144,19 +144,19 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
 
         {/* Small Screens Artwork Display (Only below 768px) */}
         <div
-          className="relative -mx-5 mt-5 aspect-[792/572] sm:-mx-8 lg:hidden"
+          className="relative -mx-5 mt-5 aspect-[1000/495] overflow-hidden sm:-mx-8 lg:hidden"
           style={{
             WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 14%)",
             maskImage: "linear-gradient(to bottom, transparent 0%, #000 14%)",
           }}
         >
           <Image
-            src="/hero-right.webp"
+            src={content.image}
             alt={content.imageAlt || "Investment advisor at work"}
             fill
             priority
             sizes="100vw"
-            className="object-cover"
+            className="origin-bottom-right scale-[1.16] object-cover"
           />
         </div>
 

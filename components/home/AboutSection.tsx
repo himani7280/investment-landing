@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { anchorHref } from "@/data/investmentContent";
-import Image from "next/image";
+import AboutCollage from "./about-collage/AboutCollage";
 import { motion } from "framer-motion";
 import {
   ArrowRight,
@@ -22,16 +22,13 @@ const features = content.features.map((feature, index) => ({
 }));
 
 const Collage = () => (
-  <div className="relative mx-auto aspect-[594/530] w-full max-w-[594px]">
-    <Image
-      src={content.image}
-      alt={content.imageAlt}
-      fill
-      sizes="(min-width: 1024px) 594px, 100vw"
-      className="object-contain"
-      priority
-    />
-  </div>
+  <AboutCollage
+    image={content.image}
+    imageAlt={content.imageAlt}
+    tagline={content.collage.tagline}
+    experienceValue={content.collage.experienceValue}
+    experienceLabel={content.collage.experienceLabel}
+  />
 );
 
 const AboutSection = () => {
