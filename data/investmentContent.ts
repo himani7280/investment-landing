@@ -84,5 +84,5 @@ export const anchorHref = (href: string | undefined) => {
 
 export const sectionIds = [
   "home", "about-us", "our-services", "why-choose-us", "how-it-works",
-  "our-partners", "testimonials", "blog", "faq", "contact-us",
+  "our-partners", "testimonials", "faq", "contact-us",
 ] as const;

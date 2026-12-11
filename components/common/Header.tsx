@@ -1,6 +1,7 @@
 
 "use client";
 
+import { useEffect } from "react";
 import { MdMailOutline } from "react-icons/md";
 import { IoCall } from "react-icons/io5";
 import { FaLinkedinIn, FaFacebookF } from "react-icons/fa";
@@ -17,8 +18,24 @@ const socialIcons = {
 };
 
 const Header = () => {
+  useEffect(() => {
+    const root = document.documentElement;
+    let lastY = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (y > lastY && y > 40) root.dataset.topbar = "hidden";
+      else if (y < lastY || y <= 40) delete root.dataset.topbar;
+      lastY = y;
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      delete root.dataset.topbar;
+    };
+  }, []);
+
   return (
-    <header className="fixed top-0 z-[60] w-full bg-gradient-to-r from-[#477fbd] to-[#3f75b2] text-white shadow-sm">
+    <header className="fixed top-0 z-[60] w-full transition-transform duration-300 [html[data-topbar=hidden]_&]:-translate-y-full bg-gradient-to-r from-[#477fbd] to-[#3f75b2] text-white shadow-sm">
       <div
         className="
           mx-auto

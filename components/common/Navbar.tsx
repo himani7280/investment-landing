@@ -38,7 +38,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className="fixed top-[37px] z-50 w-full max-w-full overflow-x-clip border-t border-[#2d6fc4] bg-white shadow-sm">
+    <header className="fixed top-[37px] z-50 transition-[top] duration-300 [html[data-topbar=hidden]_&]:top-0 w-full max-w-full overflow-x-clip border-t border-[#2d6fc4] bg-white shadow-sm">
       <nav className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-8 xl:px-10">
 
         <div className="hidden h-[80px] w-full items-center justify-between lg:flex">
@@ -122,9 +122,9 @@ const Navbar = () => {
               type="button"
               aria-label={navigation.closeMenuLabel}
               onClick={closeMobileMenu}
-              className="fixed inset-x-0 bottom-0 top-[103px] z-40 bg-black/40 lg:hidden"
+              className="fixed inset-x-0 bottom-0 top-[103px] [html[data-topbar=hidden]_&]:top-[67px] z-40 bg-black/40 lg:hidden"
             />
-            <div className="fixed bottom-0 left-0 top-[103px] z-50 w-[280px] max-w-[80vw] overflow-y-auto border-r border-[#e5e7eb] bg-white px-5 pb-6 pt-2 shadow-xl lg:hidden">
+            <div className="fixed bottom-0 left-0 top-[103px] [html[data-topbar=hidden]_&]:top-[67px] z-50 w-[280px] max-w-[80vw] overflow-y-auto border-r border-[#e5e7eb] bg-white px-5 pb-6 pt-2 shadow-xl lg:hidden">
 
             {navigation.items.map((item) => (
               <Link

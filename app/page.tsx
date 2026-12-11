@@ -4,7 +4,6 @@ import ServiceSection from '@/components/home/ServiceSection'
 import Whychoose from '@/components/home/Whychoose'
 import HowItWorks from '@/components/home/HowItWorks';
 import Testimonials from '@/components/home/Testimonials'
-import BlogsSection from '@/components/home/BlogsSection'
 import OurPartners from '@/components/home/OurPartners'
 import MotionReveal from '@/components/common/MotionReveal'
 import Faq from '@/app/faqs/Faq'
@@ -21,7 +20,6 @@ const page = () => {
       <section id="how-it-works"><MotionReveal direction="left"><HowItWorks/></MotionReveal></section>
       <section id="our-partners"><MotionReveal><OurPartners/></MotionReveal></section>
       <section id="testimonials"><MotionReveal direction="left"><Testimonials/></MotionReveal></section>
-      <section id="blog"><MotionReveal direction="right"><BlogsSection/></MotionReveal></section>
       <section id="faq"><MotionReveal><Faq/></MotionReveal></section>
       <section id="contact-us">
         <MotionReveal><ContactForm/></MotionReveal>

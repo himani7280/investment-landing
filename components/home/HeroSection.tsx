@@ -70,7 +70,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
       >
         <Image
           src="/hero-right.webp"
-          alt={content.imageAlt || "Plan, invest, grow, achieve with PrimeCore"}
+          alt={content.imageAlt || "Investment advisor at work"}
           fill
           priority
           sizes="(min-width: 1024px) 800px, 100vw"
@@ -152,7 +152,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
         >
           <Image
             src="/hero-right.webp"
-            alt={content.imageAlt || "Plan, invest, grow, achieve with PrimeCore"}
+            alt={content.imageAlt || "Investment advisor at work"}
             fill
             priority
             sizes="100vw"
